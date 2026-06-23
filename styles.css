@@ -11,6 +11,9 @@
 
 body {
     background-color: #b4b4b4;
+    display: flex;
+    gap: 40px;
+    flex-direction: column;
 }
 
 .header {
@@ -25,7 +28,6 @@ body {
     display: flex;
     justify-content: start;
     align-items: center;
-    position: relative;
     z-index: 2;
 }
 
@@ -41,7 +43,6 @@ body {
     flex: 15%;
     background-color: #737373;
     clip-path: polygon(0 0, 100% 0, 100% 100%, 2% 100%);
-    position: relative;
     z-index: 0;
 }
 
@@ -51,7 +52,7 @@ body {
     background-color: #FFFFFF;
     position: absolute;
     clip-path: polygon(100% 0, 100% 70%, 75% 100%, 50% 70%, 25% 100%, 0 70%, 0 0);
-    right: 60px;
+    right: 4%;
     top: 100px;
     z-index: 1;
     display: flex;
@@ -64,4 +65,35 @@ body {
     width: 25px;
     background-color: #545454;
     clip-path: polygon(0 35%, 35% 35%, 35% 0, 65% 0, 65% 35%, 100% 35%, 100% 65%, 65% 65%, 65% 100%, 35% 100%, 35% 65%, 0 65%);
+}
+
+.book-shelf {
+    margin-left: 2%;
+    margin-right: 10%;
+}
+
+.book {
+    height: 300px;
+    width: 200px;
+    position: relative;
+}
+
+.book-cover {
+    height: 80%;
+    width: 80%;
+    background-color: #545454;
+    position: absolute;
+    z-index: 2;
+    bottom: 13%;
+    left: 8%;
+}
+
+.book-shadow {
+    height: 80%;
+    width: 80%;
+    background-color: #737373;
+    position: absolute;
+    z-index: 1;
+    bottom: 9%;
+    left: 14%;
 }
