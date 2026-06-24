@@ -208,7 +208,33 @@ input[type="radio"] {
     width: 80%;
     background-color: #737373;
     position: absolute;
-    z-index: 1;
+    z-index: 0;
     bottom: 9%;
     left: 14%;
+}
+
+.book-marker {
+    height: 100px;
+    width: 35px;
+    background-color: #FFFFFF;
+    position: absolute;
+    clip-path: polygon(100% 0, 100% 70%, 75% 100%, 50% 70%, 25% 100%, 0 70%, 0 0);
+    right: 65%;
+    top: 80%;
+    z-index: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    border: none;
+}
+
+.book-status,
+.book-status svg,
+.book-status path {
+    pointer-events: none;
+}
+
+.book-marker:hover {
+    transform: translateY(10px);
 }
