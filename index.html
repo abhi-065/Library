@@ -6,8 +6,9 @@
     <title>Library</title>
     <link rel="stylesheet" href="styles.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Pacifico&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Pacifico&display=swap" rel="stylesheet">
+    <script src="script.js" defer></script>
 </head>
 <body>
     <div class="header">
@@ -29,18 +30,14 @@
                 <label for="pages">Number of pages</label>
                 <input type="number" name="pages" id="pages">
                 <p>Have you read this already?</p>
-                <div>
-                    <label for="yes">Yes</label>
-                    <input type="radio" name="yes" id="yes">
-                </div>
-                <div>
-                    <label for="no">No</label>
-                    <input type="radio" name="no" id="no">
-                </div>
+                <label for="yes">Yes</label>
+                <input type="radio" name="readStatus" id="yes" value="true">
+                <label for="no">No</label>
+                <input type="radio" name="readStatus" id="no" value="false">
             </div>
             <div>
-                <button value="cancel" formmethod="dialog">Cancel</button>
-                <button id="confirmBtn" value="default">Add book</button>
+                <button formmethod="dialog">Cancel</button>
+                <button id="confirmBtn">Add book</button>
             </div>
         </form>
     </dialog>
