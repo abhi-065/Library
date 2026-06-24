@@ -5,6 +5,8 @@ const title = document.getElementById("title");
 const author = document.getElementById("author");
 const pages = document.getElementById("pages");
 const bookShelf = document.querySelector(".book-shelf");
+const cancelBtn = document.querySelector("#cancelBtn");
+const form = document.querySelector("form");
 
 const myLibrary = [];
 
@@ -26,12 +28,17 @@ addBtn.addEventListener("click", () => {
     dialog.showModal();
 });
 
-confirmBtn.addEventListener("click", (event) => {
+cancelBtn.addEventListener("click", (event) => {
+    event.preventDefault();
+    dialog.close();
+});
+
+form.addEventListener("submit", (event) => {
     event.preventDefault();
     var readStatusBool = document.querySelector('input[name="readStatus"]:checked').value === "true";
     addBookToLibrary(title.value, author.value, pages.value, readStatusBool ? "Already read" : "Not read yet");
     dialog.close();
-})
+});
 
 function displayBooks() {
     bookShelf.innerHTML = "";
