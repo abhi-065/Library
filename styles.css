@@ -203,6 +203,11 @@ input[type="radio"] {
     font-size: larger;
 }
 
+.remove-book {
+    display: flex;
+    cursor: pointer;
+}
+
 .book-shadow {
     height: 80%;
     width: 80%;
@@ -232,6 +237,13 @@ input[type="radio"] {
 .book-status,
 .book-status svg,
 .book-status path {
+    pointer-events: none;
+}
+
+.book-marker svg,
+.book-marker path,
+.remove-book svg,
+.remove-book path {
     pointer-events: none;
 }
 
