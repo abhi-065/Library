@@ -69,6 +69,67 @@ body {
     clip-path: polygon(0 35%, 35% 35%, 35% 0, 65% 0, 65% 35%, 100% 35%, 100% 65%, 65% 65%, 65% 100%, 35% 100%, 35% 65%, 0 65%);
 }
 
+.marker:hover {
+    transform: translateY(10px);
+}
+
+.addDialog {
+    margin: auto;
+    border: none;
+    padding: 20px;
+    border-radius: 10px;
+    background-color: #b4b4b4;
+    font-family: "Inter", sans-serif;
+    color: #545454;
+}
+
+.addDialog::backdrop {
+    backdrop-filter: blur(5px);
+}
+
+form > div {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    font-weight: bold;
+}
+
+.inputs, .radios {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.inputs input {
+    border-radius: 5px;
+    border: none;
+    padding: 5px;
+    outline: none;
+    caret-color: #545454;
+}
+
+.radios div {
+    display: flex;
+    gap: 10px;
+}
+
+input[type="radio"] {
+    accent-color: #545454;
+}
+
+.buttons {
+    margin-top: 10px;
+}
+
+.buttons button {
+    border: none;
+    border-radius: 5px;
+    padding: 5px;
+    font-family: "Inter", sans-serif;
+    color: #545454;
+    font-weight: bold;
+}
+
 .book-shelf {
     margin-left: 2%;
     margin-right: 10%;

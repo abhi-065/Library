@@ -23,19 +23,27 @@
     <dialog class="addDialog">
         <form id="addForm">
             <div>
-                <label for="author">Author</label>
-                <input type="text" name="author" id="author">
-                <label for="title">Title</label>
-                <input type="text" name="title" id="title">
-                <label for="pages">Number of pages</label>
-                <input type="number" name="pages" id="pages">
-                <p>Have you read this already?</p>
-                <label for="yes">Yes</label>
-                <input type="radio" name="readStatus" id="yes" value="true">
-                <label for="no">No</label>
-                <input type="radio" name="readStatus" id="no" value="false">
+                <div class="inputs">
+                    <label for="title">Title</label>
+                    <input type="text" name="title" id="title">
+                    <label for="author">Author</label>
+                    <input type="text" name="author" id="author">
+                    <label for="pages">Number of pages</label>
+                    <input type="number" name="pages" id="pages">
+                </div>
+                <div class="radios">
+                    <p>Have you read this already?</p>
+                    <div>
+                        <input type="radio" name="readStatus" id="yes" value="true">
+                        <label for="yes">Yes</label>
+                    </div>
+                    <div>
+                        <input type="radio" name="readStatus" id="no" value="false">
+                        <label for="no">No</label>
+                    </div>
+                </div>
             </div>
-            <div>
+            <div class="buttons">
                 <button formmethod="dialog">Cancel</button>
                 <button id="confirmBtn">Add book</button>
             </div>
