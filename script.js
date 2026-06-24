@@ -8,6 +8,10 @@ const bookShelf = document.querySelector(".book-shelf");
 const cancelBtn = document.querySelector("#cancelBtn");
 const form = document.querySelector("form");
 
+document.addEventListener("DOMContentLoaded", () => {
+    displayBooks();
+});
+
 const myLibrary = [];
 
 function Book(titleValue, authorValue, pagesValue, readStatus) {
@@ -41,32 +45,36 @@ form.addEventListener("submit", (event) => {
 });
 
 function displayBooks() {
-    bookShelf.innerHTML = "";
-    for (const b of myLibrary) {
-        const bookCard = document.createElement("div");
-        bookCard.setAttribute("class", "book");
-        const bookCover = document.createElement("div");
-        bookCover.setAttribute("class", "book-cover");
-        const showTitle = document.createElement("div");
-        showTitle.setAttribute("class", "showTitle");
-        const showAuthor = document.createElement("div");
-        showAuthor.setAttribute("class", "showAuthor");
-        const showPages = document.createElement("div");
-        showPages.setAttribute("class", "showPages");
-        const showRead = document.createElement("div");
-        showRead.setAttribute("class", "showRead");
-        const bookShadow = document.createElement("div");
-        bookShadow.setAttribute("class", "book-shadow");
-        showTitle.innerHTML = `<p>${b.titleValue}</p>`;
-        showAuthor.innerHTML = `<p>${b.authorValue}</p>`;
-        showPages.innerHTML = `<p>${b.pagesValue}</p>`;
-        showRead.innerHTML = `<p>${b.readStatus}</p>`;
-        bookCover.appendChild(showTitle);
-        bookCover.appendChild(showAuthor);
-        bookCover.appendChild(showPages);
-        bookCover.appendChild(showRead);
-        bookCard.appendChild(bookCover);
-        bookCard.appendChild(bookShadow);
-        bookShelf.appendChild(bookCard);
+    if (myLibrary.length === 0) {
+        bookShelf.innerHTML = "<p>There are no books in your library!</p>";
+    } else {
+        bookShelf.innerHTML = "";
+        for (const b of myLibrary) {
+            const bookCard = document.createElement("div");
+            bookCard.setAttribute("class", "book");
+            const bookCover = document.createElement("div");
+            bookCover.setAttribute("class", "book-cover");
+            const showTitle = document.createElement("div");
+            showTitle.setAttribute("class", "showTitle");
+            const showAuthor = document.createElement("div");
+            showAuthor.setAttribute("class", "showAuthor");
+            const showPages = document.createElement("div");
+            showPages.setAttribute("class", "showPages");
+            const showRead = document.createElement("div");
+            showRead.setAttribute("class", "showRead");
+            const bookShadow = document.createElement("div");
+            bookShadow.setAttribute("class", "book-shadow");
+            showTitle.innerHTML = `<p>${b.titleValue}</p>`;
+            showAuthor.innerHTML = `<p>${b.authorValue}</p>`;
+            showPages.innerHTML = `<p>${b.pagesValue}</p>`;
+            showRead.innerHTML = `<p>${b.readStatus}</p>`;
+            bookCover.appendChild(showTitle);
+            bookCover.appendChild(showAuthor);
+            bookCover.appendChild(showPages);
+            bookCover.appendChild(showRead);
+            bookCard.appendChild(bookCover);
+            bookCard.appendChild(bookShadow);
+            bookShelf.appendChild(bookCard);
+        }
     }
 }

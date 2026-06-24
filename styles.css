@@ -139,6 +139,15 @@ input[type="radio"] {
     padding: 40px;
 }
 
+.book-shelf > p {
+    color: #545454;
+    font-family: "Inter", sans-serif;
+    text-align: center;
+    font-size: 50px;
+    font-weight: bold;
+    margin-top: 150px;
+}
+
 .book {
     height: 400px;
     width: 280px;
