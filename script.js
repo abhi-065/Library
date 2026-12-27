@@ -14,12 +14,17 @@ document.addEventListener("DOMContentLoaded", () => {
 
 const myLibrary = [];
 
-function Book(titleValue, authorValue, pagesValue, readStatusBool) {
-    this.titleValue = titleValue;
-    this.authorValue = authorValue;
-    this.pagesValue = pagesValue;
-    this.readStatusBool = readStatusBool;
-    this.bookId = crypto.randomUUID();
+class Book {
+
+    constructor(titleValue, authorValue, pagesValue, readStatusBool) {
+        this.titleValue = titleValue;
+        this.authorValue = authorValue;
+        this.pagesValue = pagesValue;
+        this.readStatusBool = readStatusBool;
+        this.bookId = crypto.randomUUID();
+    }
+
+
 }
 
 function addBookToLibrary(titleValue, authorValue, pagesValue, readStatusBool) {
